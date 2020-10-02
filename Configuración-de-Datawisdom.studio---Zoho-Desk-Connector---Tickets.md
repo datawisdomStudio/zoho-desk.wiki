@@ -11,8 +11,11 @@
 # Permisos solicitados Zoho Desk
 *Desk.tickets.READ
 > Obtenemos el detalle de los tickets para facilitar esta información a la herramienta data studio. Estos datos son guardados en la cache del servicio para reducir el consumo de api y el tiempo de respuesta.
+
 *Desk.settings.READ
+
 > Permiso necesario para poder obtener tus organizaciones y facilitar la configuración
-*Desk.basic.READ'
+
+*Desk.basic.READ
 > Permiso necesario para poder obtener tus organizaciones y facilitar la configuración
  
