@@ -8,7 +8,7 @@
 > Consultamos servicios de Zoho Desk para obtener los datos para data studio. Interactuamos con servicios propios para validar la licencia y automatizar la lectura de los servicios. Esta información es almacenada en el servicio de cache con el fín de mejorar los tiempos de respuesta. El fin de esta información es exclusivamente ser mostrada en losi nformes definidos por el usuario.
 * auth/userinfo.email
 > El correo electrónico del propietario de la fuente es utilizado para registrar en nuestros servicios la utilización de la cuenta. El uso del conecto implica la subscripción a nuestro servicio de forma gratuita. 
-## NOTA
+# NOTA
 Estamos trabajando en publicar el conector en la galería de google y así certificar la seguridad del mismo. Si prefieres esperar a que estemos certificados, lo entendemos, te invitamos a que te suscribas para conocer nuestras novedades.
 
 [Suscribirte](https://datawisdom.studio/zoho-desk-data-studio-connector-tickets)
