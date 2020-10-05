@@ -9,13 +9,18 @@
 * auth/userinfo.email
 > El correo electrónico del propietario de la fuente es utilizado para registrar en nuestros servicios la utilización de la cuenta. El uso del conecto implica la subscripción a nuestro servicio de forma gratuita. 
 
-**NOTA:** Estamos trabajando en publicar el conector en la galería de google y así certificar la seguridad del mismo. Si prefieres esperar a que estemos certificados, lo entendemos, te invitamos a que te suscribas para conocer nuestras novedades.
+ *Nota:* En el proceso de configuración, google te avisará que vas a acceder a un origen potencialmente inseguro, estamos trabajando en certificar nuestros conectores, si prefieres esperar a que lo hayamos hecho, te invitamos a suscribirte.
 
 [Suscribirte](https://datawisdom.studio/zoho-desk-data-studio-connector-tickets)
 
 # PASOS INSTALACIÓN CONECTOR Y DASHBOARD
 
-Si decides continuar con el proceso, antes de autorizar te aparecerá la siguiente ventana. Haz clic donde indica la imagen siguiente.
+Sigue el siguiente enlace: [Datawisdom.studio - Data Studio Connector to Zoho Desk Tickets](https://datastudio.google.com/datasources/create?connectorId=AKfycbwe1LjBuwbFG5Hd6L9ar1pnFLtJyg3JWEL8CncOcmvxQnWcvMH0Qfr-9RoRAbR2KQozQg)
+
+Una vez en datastudio, haz clic en autorizar.
+
+
+Al autorizar, te aparecerá la siguiente ventana. Haz clic donde indica la imagen siguiente.
 ![Warning](https://mcusercontent.com/a05d2d01262e2d03a06dd4c79/images/85b52ebc-45e6-46de-8120-6ca174801ee9.png)
 
 Tras haber hecho clic en Configuración avanzada, ahora deberemos hacer clic en Ir a Zoho (No Seguro).
