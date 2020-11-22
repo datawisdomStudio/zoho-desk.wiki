@@ -1,5 +1,5 @@
-| Field	Type | 	Label | Semantics | By default | Aggregation | Description |
-| :--- | ---: | ---: | ---: | ---: | ---: |
+| Field | Type | Label | Semantics | By default | Aggregation | Description |
+| :--- | :--- |---: | ---: | ---: | ---: | ---: |
 | id | types.NUMBER | Id | Dimension |  |  | Identificador del ticket |
 | ticketNumber | types.NUMBER | Ticket number | Dimension |  |  | Número de referencia del ticket |
 | layoutId | types.NUMBER | Layout id | Dimension |  |  | Id. layout |
