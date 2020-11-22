@@ -1,10 +1,10 @@
-# **Conector:** [Datawisdom.studio - Data Studio Connector to Zoho Desk Tickets](https://bit.ly/3iHgJol)
+# **Conector:** [Datawisdom.studio - Data Studio Connector to Zoho Desk Tickets](https://datastudio.google.com/datasources/create?connectorId=AKfycbzDOzP3gNsCTLV-xRbQa4NK83v0NKFnpevkzbJu6Ou6DqX8JEqviVBREI6tc78Bw3OF)
 # Requerimientos:
 * Cuenta de Zoho con organización de Zoho Desk Activa (Utilizar Zoho Desk).
 * Google Data Studio Account
 
 # Instalación
-1. Sigue el siguiente enlace: [Datawisdom.studio - Data Studio Connector to Zoho Desk Tickets](https://bit.ly/3iHgJol)
+1. Sigue el siguiente enlace: [Datawisdom.studio - Data Studio Connector to Zoho Desk Tickets](https://datastudio.google.com/datasources/create?connectorId=AKfycbzDOzP3gNsCTLV-xRbQa4NK83v0NKFnpevkzbJu6Ou6DqX8JEqviVBREI6tc78Bw3OF)
 2. Autoriza el acceso del conector a tu cuenta de Data Studio.
 3. Autoriza el acceso del conector a tu cuenta de Zoho Desk.
 
@@ -18,7 +18,6 @@
 
  *Nota:* En el proceso de configuración, google te avisará que vas a acceder a un origen potencialmente inseguro, estamos trabajando en certificar nuestros conectores, si prefieres esperar a que lo hayamos hecho, te invitamos a suscribirte.
 
-[Suscribirte](https://datawisdom.studio/zoho-desk-data-studio-connector-tickets)
 
 # PASOS INSTALACIÓN CONECTOR Y DASHBOARD
 Al autorizar, te aparecerá la siguiente ventana. Haz clic donde indica la imagen siguiente.
